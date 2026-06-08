@@ -1,0 +1,116 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+ 
+    body {
+      background: #3a9fe8;
+      font-family: 'Nunito', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px 24px 48px;
+    }
+ 
+    h1 {
+      font-size: 32px;
+      font-weight: 800;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+ 
+    .goal {
+      font-size: 16px;
+      color: rgba(255,255,255,0.85);
+      margin-bottom: 32px;
+    }
+ 
+    .big-cup {
+      width: 150px;
+      height: 170px;
+      background: #ffffff;
+      border: 3px solid #1a6fbe;
+      border-top: none;
+      border-radius: 0 0 30px 30px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 28px;
+      position: relative;
+      overflow: hidden;
+    }
+ 
+    .big-cup-fill {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #5bb8f5;
+      height: 0%;
+      transition: height 0.4s ease;
+      border-radius: 0 0 27px 27px;
+    }
+ 
+    .big-cup-text {
+      position: relative;
+      z-index: 1;
+      font-size: 26px;
+      font-weight: 800;
+      color: #1a5fa8;
+    }
+ 
+    .hint {
+      font-size: 15px;
+      color: rgba(255,255,255,0.9);
+      margin-bottom: 24px;
+    }
+ 
+    .cups-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      max-width: 360px;
+      width: 100%;
+    }
+ 
+    .cup {
+      background: rgba(255,255,255,0.35);
+      border: 2px solid rgba(255,255,255,0.7);
+      border-top: none;
+      border-radius: 0 0 18px 18px;
+      height: 90px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: background 0.25s, transform 0.15s;
+      user-select: none;
+    }
+ 
+    .cup:hover {
+      transform: translateY(-3px);
+      background: rgba(255,255,255,0.5);
+    }
+ 
+    .cup.filled {
+      background: #1a6fbe;
+      border-color: #1255a0;
+    }
+ 
+    .cup .ml {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1;
+    }
+ 
+    .cup .label {
+      font-size: 11px;
+      font-weight: 600;
+      color: rgba(255,255,255,0.85);
+      letter-spacing: 1px;
+    }
